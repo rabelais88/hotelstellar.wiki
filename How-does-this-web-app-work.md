@@ -11,4 +11,5 @@ for admin's side, the app is rendered by React. Using material-ui and prebuilt l
 
 **get and post**
 client: jquery ajax
+
 admin: get-superagent(lightweight library to replace jquery ajax), post-fetch(react native)
